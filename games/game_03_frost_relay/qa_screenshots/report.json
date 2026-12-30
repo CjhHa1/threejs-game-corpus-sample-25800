@@ -1,0 +1,54 @@
+{
+  "startedAt": "2026-12-30T07:24:53.276Z",
+  "checks": {
+    "titleState": "pass",
+    "startState": "pass",
+    "playerMoved": "pass (11.8m)",
+    "pixelDiff": "pass (29.2%)",
+    "pauseState": "pass",
+    "empFired": "pass",
+    "fps": "WARN (10) — headless swiftshader",
+    "hackCameraClear": "pass (6.30m)",
+    "tower1": "pass",
+    "tower2": "pass",
+    "tower3": "pass",
+    "victory": "pass"
+  },
+  "screenshots": [
+    "qa_screenshots/01_title.png",
+    "qa_screenshots/02_gameplay_start.png",
+    "qa_screenshots/03_after_input.png",
+    "qa_screenshots/04_pause_overlay.png",
+    "qa_screenshots/05_emp_pulse.png",
+    "qa_screenshots/06_hacking.png",
+    "qa_screenshots/07_victory.png"
+  ],
+  "fps": 10,
+  "finalState": {
+    "state": "victory",
+    "phase": 3,
+    "playerPos": {
+      "x": 7.435990087631357,
+      "y": 1.711221281748739,
+      "z": -161.54330614000023
+    },
+    "towersRemaining": 0,
+    "detection": 0,
+    "alertLevel": "calm",
+    "empCharges": 4,
+    "cameraPos": {
+      "x": 19.51339612899703,
+      "y": 9.01277880798928,
+      "z": -133.23809088437497
+    },
+    "camToPlayerDist": 31.628494900394752,
+    "hackProgress": 0,
+    "hacking": false
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [
+    "[.WebGL-0x11c00826600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x11c00826600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "errorCount": 0
+}
