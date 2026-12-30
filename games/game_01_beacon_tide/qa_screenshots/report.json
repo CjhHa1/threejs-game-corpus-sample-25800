@@ -1,0 +1,140 @@
+{
+  "errors": [],
+  "checks": {
+    "titleFraming": {
+      "hudVisible": false,
+      "shipCenter": {
+        "x": 855.6,
+        "y": 555.6
+      },
+      "shipMastTop": {
+        "x": 856.4,
+        "y": 175.8
+      },
+      "shipWaterline": {
+        "x": 934.8,
+        "y": 655.7
+      },
+      "lighthouseBase": {
+        "x": 613.3,
+        "y": 305.1
+      },
+      "lighthouseTop": {
+        "x": 612.6,
+        "y": 86.3
+      },
+      "titleCopyRect": {
+        "left": 68,
+        "right": 353,
+        "top": 162.359375,
+        "bottom": 557.625
+      }
+    },
+    "titleHudHidden": true,
+    "titleSubjectsInFrame": true,
+    "titleClearOfCopy": true,
+    "titleSubjectSeparation": true,
+    "hudVisibleInGame": true,
+    "sailSpanAtStart": {
+      "width": 102,
+      "height": 242.8
+    },
+    "bottomNoOverlap1280": {
+      "rects": [
+        {
+          "id": "hud-controls",
+          "left": 16,
+          "right": 149.328125,
+          "top": 604.46875,
+          "bottom": 704
+        },
+        {
+          "id": "hud-sail-card",
+          "left": 492,
+          "right": 788,
+          "top": 650,
+          "bottom": 704
+        },
+        {
+          "id": "hud-mute",
+          "left": 1184.25,
+          "right": 1264,
+          "top": 669,
+          "bottom": 704
+        }
+      ],
+      "overlaps": [],
+      "ok": true
+    },
+    "bottomNoOverlap1024": {
+      "rects": [
+        {
+          "id": "hud-controls",
+          "left": 16,
+          "right": 149.328125,
+          "top": 524.46875,
+          "bottom": 624
+        },
+        {
+          "id": "hud-sail-card",
+          "left": 364,
+          "right": 660,
+          "top": 570,
+          "bottom": 624
+        },
+        {
+          "id": "hud-mute",
+          "left": 928.25,
+          "right": 1008,
+          "top": 589,
+          "bottom": 624
+        }
+      ],
+      "overlaps": [],
+      "ok": true
+    },
+    "sailSpanAfterInput": {
+      "width": 110.8,
+      "height": 228.5
+    },
+    "inputDiffRatio": 0.8991,
+    "telemetryBefore": {
+      "phase": "playing",
+      "x": 0,
+      "z": 0.1,
+      "speed": 0.66,
+      "hull": 100,
+      "oil": 75,
+      "stage": 0,
+      "lit": 0,
+      "time": 0.83
+    },
+    "telemetryAfter": {
+      "phase": "playing",
+      "x": -0.1,
+      "z": 1.1,
+      "speed": 0.47,
+      "hull": 100,
+      "oil": 75,
+      "stage": 0,
+      "lit": 0,
+      "time": 2.16
+    },
+    "stateProgressed": true,
+    "lightWorked": true,
+    "titleResetClean": true,
+    "stormStage": true,
+    "errorCount": 0
+  },
+  "screenshots": [
+    "01_title.png",
+    "02_gameplay_start.png",
+    "03_after_input.png",
+    "04_sea_chart.png",
+    "05_lighthouse_lit.png",
+    "06_storm_driftwood.png",
+    "07_pause.png"
+  ],
+  "ok": true,
+  "attempts": 2
+}

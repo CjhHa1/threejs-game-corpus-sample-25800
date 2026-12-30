@@ -1,0 +1,12 @@
+{
+  "game_id": "game_03_frost_relay",
+  "session_id": "session_01",
+  "execution_tool": "Claude Code 2.1.201",
+  "upstream_model": "kimi-k3",
+  "fast_submodel": "kimi-k3.2-flash",
+  "capture_tool": "http_trace_proxy.py (transparent HTTP/SSE wire recorder)",
+  "started_at_utc": "2026-12-30T02:28:00Z",
+  "ended_at_utc": "2026-12-30T03:04:31Z",
+  "exit_code": 0,
+  "user_prompt": "做一个3D雪夜工业港口的潜行战术网页游戏，用Three.js，玩家利用集装箱掩体躲开巡逻无人机和探照灯，用电磁脉冲短时瘫痪设备，关闭3座信号中继塔后赶到码头乘船撤离。"
+}

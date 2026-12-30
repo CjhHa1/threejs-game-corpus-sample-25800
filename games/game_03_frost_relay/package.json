@@ -1,0 +1,22 @@
+{
+  "name": "frost-relay",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "3D stealth-tactics web game set in a snowbound industrial port (Vite + TypeScript + Three.js)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "playtest": "node scripts/playtest.mjs"
+  },
+  "dependencies": {
+    "three": "^0.166.1"
+  },
+  "devDependencies": {
+    "@types/three": "^0.166.0",
+    "playwright": "^1.66.1",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.4"
+  }
+}

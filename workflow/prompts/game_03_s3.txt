@@ -1,0 +1,1 @@
+上一轮还没来得及完成收尾，`npx tsc --noEmit` 报了 src/entities/drone.ts 里 groundPool 私有属性访问错误。请修复编译错误，跑完 `npx tsc --noEmit && npm run build` 和 `node scripts/playtest.mjs` 刷新全部截图并复查，最后更新 HANDOFF.md。

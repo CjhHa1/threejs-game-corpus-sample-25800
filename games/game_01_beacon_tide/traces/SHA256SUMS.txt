@@ -1,0 +1,6 @@
+01b3ca6cebe8aba0119359a9974388ceb1b074f4bbb9b1f566065b14fa627bb4  session_01_traces.jsonl  # uncompressed (10594372 bytes)
+f0989423b5268613da3dd233c2b1f5041012c9cb62766a646489430597b7b949  session_01_traces.jsonl.gz  # gzip (5574982 bytes)
+3d67dc1ee5e82264333c7a906bfca4446dd2bd4350f18b5379d8e844d43c7358  session_02_traces.jsonl  # uncompressed (28671260 bytes)
+836595c902efd8be6b36e7d4d13b8740a84ff937e109e135c430f83d37b98df2  session_02_traces.jsonl.gz  # gzip (18657743 bytes)
+814f3d3f55227429070ab8c8b2d033ee4ab7d636eee6aeda5473f2ddb698b629  session_03_traces.jsonl  # uncompressed (126882225 bytes)
+9f685d73003130e4ada94fa0fc3713a19526287920259ef32b784ec20ec18ca2  session_03_traces.jsonl.gz  # gzip (87813604 bytes)

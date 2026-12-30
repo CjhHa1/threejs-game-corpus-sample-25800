@@ -1,0 +1,12 @@
+{
+  "game_id": "game_03_frost_relay",
+  "session_id": "session_03",
+  "execution_tool": "Claude Code 2.1.201",
+  "upstream_model": "kimi-k3",
+  "fast_submodel": "kimi-k3.2-flash",
+  "capture_tool": "http_trace_proxy.py (transparent HTTP/SSE wire recorder)",
+  "started_at_utc": "2026-12-30T03:26:06Z",
+  "ended_at_utc": "2026-12-30T03:30:25Z",
+  "exit_code": 0,
+  "user_prompt": "上一轮还没来得及完成收尾，`npx tsc --noEmit` 报了 src/entities/drone.ts 里 groundPool 私有属性访问错误。请修复编译错误，跑完 `npx tsc --noEmit && npm run build` 和 `node scripts/playtest.mjs` 刷新全部截图并复查，最后更新 HANDOFF.md。"
+}

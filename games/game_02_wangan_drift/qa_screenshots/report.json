@@ -1,0 +1,143 @@
+{
+  "timestamp": "2026-12-30T08:53:41.783Z",
+  "durationMs": 36457,
+  "url": "http://127.0.0.1:61902/",
+  "fpsObserved": 2.337723057741761,
+  "frameCount": 157,
+  "runtimeErrorCount": 0,
+  "runtimeErrors": [],
+  "screenshots": [
+    "qa_screenshots/01_title.png",
+    "qa_screenshots/02_countdown.png",
+    "qa_screenshots/03_gameplay_start.png",
+    "qa_screenshots/04_after_input.png",
+    "qa_screenshots/05_drift_combo.png",
+    "qa_screenshots/06_nitro_boost.png",
+    "qa_screenshots/07_lap2_fog.png",
+    "qa_screenshots/08_lap3_rain.png",
+    "qa_screenshots/09_pause.png",
+    "qa_screenshots/10_victory.png",
+    "qa_screenshots/11_defeat.png",
+    "qa_screenshots/12_mountain_pass.png",
+    "qa_screenshots/13_tunnel.png"
+  ],
+  "pixelDiffRatio": 0.431923828125,
+  "assertions": [
+    {
+      "name": "Title overlay visible and gameplay HUD hidden",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Initial mode is title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Clicking Start enters countdown mode",
+      "passed": true,
+      "detail": "mode=countdown"
+    },
+    {
+      "name": "Countdown completes into racing mode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Accelerating with W exceeds 100 km/h",
+      "passed": true,
+      "detail": "speed=102.4 km/h"
+    },
+    {
+      "name": "Canvas pixels change significantly under simulated input",
+      "passed": true,
+      "detail": "diffRatio=0.432"
+    },
+    {
+      "name": "Vehicle progresses along track under input",
+      "passed": true,
+      "detail": "moved=104.9m"
+    },
+    {
+      "name": "Handbrake initiates sustained drift with combo multiplier growth",
+      "passed": true,
+      "detail": "maxPoints=3502, maxMult=2, maxSlip=28.8deg, pendingAtEnd=787"
+    },
+    {
+      "name": "Clean drift exit banks points and recharges nitro",
+      "passed": true,
+      "detail": "bankedTotal=2855, expected>=669, nitroBefore=50.0, nitroAfter=62.0"
+    },
+    {
+      "name": "Shift activates nitro boost with blue flames and high top speed",
+      "passed": true,
+      "detail": "active=true, nitro=86.1, speed=195.9 km/h"
+    },
+    {
+      "name": "Lap 2 triggers dense fog and damp road surface",
+      "passed": true,
+      "detail": "phase=2, fog=0.0078, wet=0.48"
+    },
+    {
+      "name": "HUD weather badge reflects Lap 2 fog phase",
+      "passed": true,
+      "detail": "label=\"起雾 · 海雾侵袭\""
+    },
+    {
+      "name": "Lap 3 brings heavy slanted rain and slippery wet asphalt",
+      "passed": true,
+      "detail": "phase=3, rain=1.00, wet=1.00, fog=0.0108"
+    },
+    {
+      "name": "Coastal mountain pass section keeps car on road in rain",
+      "passed": true,
+      "detail": "lateral=-0.00"
+    },
+    {
+      "name": "Mountain tunnel section renders with car inside tunnel bounds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Esc pauses race and shows pause overlay",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Esc resumes race",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "M toggles sound mute state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Crossing finish line after 3 laps shows victory result screen",
+      "passed": true,
+      "detail": "mode=finished, pos=1, title=\"冠军 · 湾岸制霸\""
+    },
+    {
+      "name": "Instant restart resets to countdown without page reload",
+      "passed": true,
+      "detail": "mode=countdown, lap=1"
+    },
+    {
+      "name": "Finishing behind AI opponents shows defeat result screen",
+      "passed": true,
+      "detail": "mode=finished, pos=4, title=\"惜败 · 第 4 名完赛\""
+    },
+    {
+      "name": "Return to title hides HUD and restores title overlay",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Zero runtime console/page errors during entire playtest",
+      "passed": true,
+      "detail": "none"
+    }
+  ],
+  "passed": true
+}

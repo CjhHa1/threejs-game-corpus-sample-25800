@@ -1,0 +1,12 @@
+{
+  "game_id": "game_01_beacon_tide",
+  "session_id": "session_03",
+  "execution_tool": "Claude Code 2.1.201",
+  "upstream_model": "kimi-k3.2-flash",
+  "fast_submodel": "kimi-k3.2-flash",
+  "capture_tool": "http_trace_proxy.py (transparent HTTP/SSE wire recorder)",
+  "started_at_utc": "2026-12-30T06:44:12Z",
+  "ended_at_utc": "2026-12-30T07:10:09Z",
+  "exit_code": 0,
+  "user_prompt": "试玩了，还需要打磨一轮：标题页隐藏游戏HUD并让船和灯塔完整入画别被帆挡字；帆船、灯塔和岛屿的3D建模做精细些（曲面鼓风帆、索具、舵轮舱灯、石砌灯室和礁石层次），跟拍时别让帆侧看消失，底部操作提示别和帆量条重叠，最后重新构建、跑完 playtest 刷新截图并更新 HANDOFF.md。"
+}

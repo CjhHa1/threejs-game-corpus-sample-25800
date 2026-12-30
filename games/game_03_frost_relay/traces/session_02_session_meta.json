@@ -1,0 +1,12 @@
+{
+  "game_id": "game_03_frost_relay",
+  "session_id": "session_02",
+  "execution_tool": "Claude Code 2.1.201",
+  "upstream_model": "kimi-k3",
+  "fast_submodel": "kimi-k3.2-flash",
+  "capture_tool": "http_trace_proxy.py (transparent HTTP/SSE wire recorder)",
+  "started_at_utc": "2026-12-30T03:05:12Z",
+  "ended_at_utc": "2026-12-30T03:23:31Z",
+  "exit_code": 1,
+  "user_prompt": "看了截图，港口氛围和雷达很不错，按 HANDOFF.md 继续打磨一轮：把主角模型细化成带防寒服、兜帽、发光护目镜和战术背包的特工别像单色胶囊；加上相机防穿集装箱碰撞收缩、集装箱顶积雪与雪地脚印、以及登船撤离时的离港镜头演出，顺便把无人机和探照灯在画面里的存在感调明显些，跑完构建和试玩截图。"
+}

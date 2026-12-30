@@ -1,0 +1,756 @@
+{
+  "order_id": 25800,
+  "corpus_root": "<CORPUS_ROOT>",
+  "games": [
+    {
+      "game_id": "game_01_beacon_tide",
+      "sessions": [
+        {
+          "order": 1,
+          "session_id": "session_01",
+          "role": "initial_brief",
+          "execution_tool": "Claude Code 2.1.201",
+          "upstream_model": "kimi-k3",
+          "started_at_utc": "2026-12-30T02:28:00Z",
+          "ended_at_utc": "2026-12-30T02:45:19Z",
+          "exit_code": 0,
+          "user_prompt": "做一个3D风暴海域帆船探索网页游戏，用Three.js，玩家根据风向调帆航行，在浓雾和雷暴中点亮4座离岛灯塔，要注意船体耐久和灯油，还能切海图看航线。",
+          "http_calls": 33,
+          "models": [
+            "kimi-k3"
+          ],
+          "tool_counts": {
+            "Bash": 10,
+            "Skill": 1,
+            "Read": 7,
+            "TaskCreate": 6,
+            "TaskUpdate": 11,
+            "Write": 23,
+            "Edit": 12
+          },
+          "input_tokens_total": 1487825,
+          "output_tokens_total": 43986,
+          "trace_file": "traces/session_01_traces.jsonl",
+          "manifest_file": "traces/session_01_manifest.json"
+        },
+        {
+          "order": 2,
+          "session_id": "session_02",
+          "role": "human_feedback_round_1",
+          "execution_tool": "Claude Code 2.1.201",
+          "upstream_model": "kimi-k3",
+          "started_at_utc": "2026-12-30T02:51:46Z",
+          "ended_at_utc": "2026-12-30T03:03:30Z",
+          "exit_code": 0,
+          "user_prompt": "看了截图，按 HANDOFF.md 继续打磨：修一下出航后左上角船体耐久条变空的问题，标题镜头拉远些别让帆挡脸，海面波浪和灯塔光束再做细腻亮一点，罗盘加上目标灯塔方向和最佳调帆标记，顺便把雷暴闪电预警圈和漂流障碍做进去，跑完构建和试玩截图。",
+          "http_calls": 34,
+          "models": [
+            "kimi-k3"
+          ],
+          "tool_counts": {
+            "Bash": 4,
+            "Read": 17,
+            "Edit": 29,
+            "Write": 1
+          },
+          "input_tokens_total": 1851337,
+          "output_tokens_total": 24464,
+          "trace_file": "traces/session_02_traces.jsonl",
+          "manifest_file": "traces/session_02_manifest.json"
+        },
+        {
+          "order": 3,
+          "session_id": "session_03",
+          "role": "human_feedback_round_2",
+          "execution_tool": "Claude Code 2.1.201",
+          "upstream_model": "kimi-k3.2-flash",
+          "started_at_utc": "2026-12-30T06:44:12Z",
+          "ended_at_utc": "2026-12-30T07:10:09Z",
+          "exit_code": 0,
+          "user_prompt": "试玩了，还需要打磨一轮：标题页隐藏游戏HUD并让船和灯塔完整入画别被帆挡字；帆船、灯塔和岛屿的3D建模做精细些（曲面鼓风帆、索具、舵轮舱灯、石砌灯室和礁石层次），跟拍时别让帆侧看消失，底部操作提示别和帆量条重叠，最后重新构建、跑完 playtest 刷新截图并更新 HANDOFF.md。",
+          "http_calls": 39,
+          "models": [
+            "kimi-k3.2-flash"
+          ],
+          "tool_counts": {
+            "Skill": 2,
+            "Bash": 17,
+            "Read": 46,
+            "TaskCreate": 4,
+            "Write": 9,
+            "Edit": 56,
+            "TaskUpdate": 4
+          },
+          "input_tokens_total": 4990574,
+          "output_tokens_total": 122216,
+          "trace_file": "traces/session_03_traces.jsonl",
+          "manifest_file": "traces/session_03_manifest.json"
+        }
+      ],
+      "total_model_calls": 106,
+      "user_input_turns_after_initial": 2,
+      "models_used": [
+        "kimi-k3",
+        "kimi-k3.2-flash"
+      ],
+      "forbidden_models_found": [],
+      "written_files_in_traces": [
+        "<GAME_WORKSPACE>/HANDOFF.md",
+        "<GAME_WORKSPACE>/PRD.md",
+        "<GAME_WORKSPACE>/README.md",
+        "<GAME_WORKSPACE>/index.html",
+        "<GAME_WORKSPACE>/package.json",
+        "<GAME_WORKSPACE>/scripts/playtest.mjs",
+        "<GAME_WORKSPACE>/src/audio/sound.ts",
+        "<GAME_WORKSPACE>/src/entities/driftwood.ts",
+        "<GAME_WORKSPACE>/src/entities/ship.ts",
+        "<GAME_WORKSPACE>/src/game.ts",
+        "<GAME_WORKSPACE>/src/main.ts",
+        "<GAME_WORKSPACE>/src/systems/camera.ts",
+        "<GAME_WORKSPACE>/src/systems/particles.ts",
+        "<GAME_WORKSPACE>/src/systems/wind.ts",
+        "<GAME_WORKSPACE>/src/types.ts",
+        "<GAME_WORKSPACE>/src/ui/chart.ts",
+        "<GAME_WORKSPACE>/src/ui/hud.ts",
+        "<GAME_WORKSPACE>/src/ui/screens.ts",
+        "<GAME_WORKSPACE>/src/world/geo.ts",
+        "<GAME_WORKSPACE>/src/world/islands.ts",
+        "<GAME_WORKSPACE>/src/world/ocean.ts",
+        "<GAME_WORKSPACE>/src/world/sky.ts",
+        "<GAME_WORKSPACE>/src/world/textures.ts",
+        "<GAME_WORKSPACE>/tsconfig.json",
+        "<GAME_WORKSPACE>/vite.config.ts"
+      ],
+      "secret_leaks": [],
+      "build_ok": true,
+      "playtest_report": {
+        "errors": [],
+        "checks": {
+          "titleFraming": {
+            "hudVisible": false,
+            "shipCenter": {
+              "x": 855.6,
+              "y": 555.6
+            },
+            "shipMastTop": {
+              "x": 856.4,
+              "y": 175.8
+            },
+            "shipWaterline": {
+              "x": 934.8,
+              "y": 655.7
+            },
+            "lighthouseBase": {
+              "x": 613.3,
+              "y": 305.1
+            },
+            "lighthouseTop": {
+              "x": 612.6,
+              "y": 86.3
+            },
+            "titleCopyRect": {
+              "left": 68,
+              "right": 353,
+              "top": 162.359375,
+              "bottom": 557.625
+            }
+          },
+          "titleHudHidden": true,
+          "titleSubjectsInFrame": true,
+          "titleClearOfCopy": true,
+          "titleSubjectSeparation": true,
+          "hudVisibleInGame": true,
+          "sailSpanAtStart": {
+            "width": 102,
+            "height": 242.8
+          },
+          "bottomNoOverlap1280": {
+            "rects": [
+              {
+                "id": "hud-controls",
+                "left": 16,
+                "right": 149.328125,
+                "top": 604.46875,
+                "bottom": 704
+              },
+              {
+                "id": "hud-sail-card",
+                "left": 492,
+                "right": 788,
+                "top": 650,
+                "bottom": 704
+              },
+              {
+                "id": "hud-mute",
+                "left": 1184.25,
+                "right": 1264,
+                "top": 669,
+                "bottom": 704
+              }
+            ],
+            "overlaps": [],
+            "ok": true
+          },
+          "bottomNoOverlap1024": {
+            "rects": [
+              {
+                "id": "hud-controls",
+                "left": 16,
+                "right": 149.328125,
+                "top": 524.46875,
+                "bottom": 624
+              },
+              {
+                "id": "hud-sail-card",
+                "left": 364,
+                "right": 660,
+                "top": 570,
+                "bottom": 624
+              },
+              {
+                "id": "hud-mute",
+                "left": 928.25,
+                "right": 1008,
+                "top": 589,
+                "bottom": 624
+              }
+            ],
+            "overlaps": [],
+            "ok": true
+          },
+          "sailSpanAfterInput": {
+            "width": 110.8,
+            "height": 228.5
+          },
+          "inputDiffRatio": 0.8991,
+          "telemetryBefore": {
+            "phase": "playing",
+            "x": 0,
+            "z": 0.1,
+            "speed": 0.66,
+            "hull": 100,
+            "oil": 75,
+            "stage": 0,
+            "lit": 0,
+            "time": 0.83
+          },
+          "telemetryAfter": {
+            "phase": "playing",
+            "x": -0.1,
+            "z": 1.1,
+            "speed": 0.47,
+            "hull": 100,
+            "oil": 75,
+            "stage": 0,
+            "lit": 0,
+            "time": 2.16
+          },
+          "stateProgressed": true,
+          "lightWorked": true,
+          "titleResetClean": true,
+          "stormStage": true,
+          "errorCount": 0
+        },
+        "screenshots": [
+          "01_title.png",
+          "02_gameplay_start.png",
+          "03_after_input.png",
+          "04_sea_chart.png",
+          "05_lighthouse_lit.png",
+          "06_storm_driftwood.png",
+          "07_pause.png"
+        ],
+        "ok": true,
+        "attempts": 2
+      },
+      "screenshots": [
+        "01_title.png",
+        "02_gameplay_start.png",
+        "03_after_input.png",
+        "04_sea_chart.png",
+        "05_lighthouse_lit.png",
+        "06_storm_driftwood.png",
+        "07_pause.png"
+      ],
+      "required_files": {
+        "PRD.md": true,
+        "README.md": true,
+        "HANDOFF.md": true,
+        "package.json": true,
+        "dist/index.html": true,
+        "CLAUDE.md": true
+      },
+      "pass": true,
+      "skills_included": [
+        ".claude/skills/threejs-game-architect/SKILL.md",
+        ".claude/skills/threejs-playtest-qa/SKILL.md",
+        ".claude/skills/threejs-visual-audio-craft/SKILL.md"
+      ]
+    },
+    {
+      "game_id": "game_02_wangan_drift",
+      "sessions": [
+        {
+          "order": 1,
+          "session_id": "session_01",
+          "role": "initial_brief",
+          "execution_tool": "Claude Code 2.1.201",
+          "upstream_model": "kimi-k3.2-flash",
+          "started_at_utc": "2026-12-30T08:11:07Z",
+          "ended_at_utc": "2026-12-30T08:52:35Z",
+          "exit_code": 0,
+          "user_prompt": "做一个3D夜间高架公路与海岸山道的漂移赛车网页游戏，用Three.js，支持手刹漂移连击攒氮气加速，跟3辆AI对手跑3圈，后两圈陆续起雾、下斜雨且路面变湿滑增加挑战。",
+          "http_calls": 75,
+          "models": [
+            "kimi-k3.2-flash"
+          ],
+          "tool_counts": {
+            "Skill": 3,
+            "Bash": 42,
+            "Write": 26,
+            "TaskCreate": 5,
+            "TaskUpdate": 9,
+            "Edit": 79,
+            "Read": 21
+          },
+          "input_tokens_total": 11059784,
+          "output_tokens_total": 210400,
+          "trace_file": "traces/session_01_traces.jsonl",
+          "manifest_file": "traces/session_01_manifest.json"
+        }
+      ],
+      "total_model_calls": 75,
+      "user_input_turns_after_initial": 0,
+      "models_used": [
+        "kimi-k3.2-flash"
+      ],
+      "forbidden_models_found": [],
+      "written_files_in_traces": [
+        "<GAME_WORKSPACE>/HANDOFF.md",
+        "<GAME_WORKSPACE>/PRD.md",
+        "<GAME_WORKSPACE>/README.md",
+        "<GAME_WORKSPACE>/index.html",
+        "<GAME_WORKSPACE>/package.json",
+        "<GAME_WORKSPACE>/scripts/playtest.mjs",
+        "<GAME_WORKSPACE>/src/audio/sound.ts",
+        "<GAME_WORKSPACE>/src/entities/ai.ts",
+        "<GAME_WORKSPACE>/src/entities/carModel.ts",
+        "<GAME_WORKSPACE>/src/entities/player.ts",
+        "<GAME_WORKSPACE>/src/main.ts",
+        "<GAME_WORKSPACE>/src/systems/camera.ts",
+        "<GAME_WORKSPACE>/src/systems/particles.ts",
+        "<GAME_WORKSPACE>/src/systems/race.ts",
+        "<GAME_WORKSPACE>/src/types.ts",
+        "<GAME_WORKSPACE>/src/ui/hud.ts",
+        "<GAME_WORKSPACE>/src/ui/styles.css",
+        "<GAME_WORKSPACE>/src/world/environment.ts",
+        "<GAME_WORKSPACE>/src/world/textures.ts",
+        "<GAME_WORKSPACE>/src/world/track.ts",
+        "<GAME_WORKSPACE>/src/world/weather.ts",
+        "<GAME_WORKSPACE>/tsconfig.json",
+        "<GAME_WORKSPACE>/vite.config.ts"
+      ],
+      "secret_leaks": [],
+      "build_ok": true,
+      "playtest_report": {
+        "timestamp": "2026-12-30T08:49:33.408Z",
+        "durationMs": 36107,
+        "url": "http://127.0.0.1:60024/",
+        "fpsObserved": 5.294273360981192,
+        "frameCount": 150,
+        "runtimeErrorCount": 0,
+        "runtimeErrors": [],
+        "screenshots": [
+          "qa_screenshots/01_title.png",
+          "qa_screenshots/02_countdown.png",
+          "qa_screenshots/03_gameplay_start.png",
+          "qa_screenshots/04_after_input.png",
+          "qa_screenshots/05_drift_combo.png",
+          "qa_screenshots/06_nitro_boost.png",
+          "qa_screenshots/07_lap2_fog.png",
+          "qa_screenshots/08_lap3_rain.png",
+          "qa_screenshots/09_pause.png",
+          "qa_screenshots/10_victory.png",
+          "qa_screenshots/11_defeat.png",
+          "qa_screenshots/12_mountain_pass.png",
+          "qa_screenshots/13_tunnel.png"
+        ],
+        "pixelDiffRatio": 0.42886176215277777,
+        "assertions": [
+          {
+            "name": "Title overlay visible and gameplay HUD hidden",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "Initial mode is title",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "Clicking Start enters countdown mode",
+            "passed": true,
+            "detail": "mode=countdown"
+          },
+          {
+            "name": "Countdown completes into racing mode",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "Accelerating with W exceeds 100 km/h",
+            "passed": true,
+            "detail": "speed=102.4 km/h"
+          },
+          {
+            "name": "Canvas pixels change significantly under simulated input",
+            "passed": true,
+            "detail": "diffRatio=0.429"
+          },
+          {
+            "name": "Vehicle progresses along track under input",
+            "passed": true,
+            "detail": "moved=104.4m"
+          },
+          {
+            "name": "Handbrake initiates sustained drift with combo multiplier growth",
+            "passed": true,
+            "detail": "maxPoints=3502, maxMult=2, maxSlip=28.8deg, pendingAtEnd=787"
+          },
+          {
+            "name": "Clean drift exit banks points and recharges nitro",
+            "passed": true,
+            "detail": "bankedTotal=2855, expected>=669, nitroBefore=50.0, nitroAfter=62.0"
+          },
+          {
+            "name": "Shift activates nitro boost with blue flames and high top speed",
+            "passed": true,
+            "detail": "active=true, nitro=86.1, speed=195.9 km/h"
+          },
+          {
+            "name": "Lap 2 triggers dense fog and damp road surface",
+            "passed": true,
+            "detail": "phase=2, fog=0.0078, wet=0.48"
+          },
+          {
+            "name": "HUD weather badge reflects Lap 2 fog phase",
+            "passed": true,
+            "detail": "label=\"起雾 · 海雾侵袭\""
+          },
+          {
+            "name": "Lap 3 brings heavy slanted rain and slippery wet asphalt",
+            "passed": true,
+            "detail": "phase=3, rain=1.00, wet=1.00, fog=0.0108"
+          },
+          {
+            "name": "Coastal mountain pass section keeps car on road in rain",
+            "passed": true,
+            "detail": "lateral=-0.00"
+          },
+          {
+            "name": "Mountain tunnel section renders with car inside tunnel bounds",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "Esc pauses race and shows pause overlay",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "Esc resumes race",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "M toggles sound mute state",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "Crossing finish line after 3 laps shows victory result screen",
+            "passed": true,
+            "detail": "mode=finished, pos=1, title=\"冠军 · 湾岸制霸\""
+          },
+          {
+            "name": "Instant restart resets to countdown without page reload",
+            "passed": true,
+            "detail": "mode=countdown, lap=1"
+          },
+          {
+            "name": "Finishing behind AI opponents shows defeat result screen",
+            "passed": true,
+            "detail": "mode=finished, pos=4, title=\"惜败 · 第 4 名完赛\""
+          },
+          {
+            "name": "Return to title hides HUD and restores title overlay",
+            "passed": true,
+            "detail": ""
+          },
+          {
+            "name": "Zero runtime console/page errors during entire playtest",
+            "passed": true,
+            "detail": "none"
+          }
+        ],
+        "passed": true
+      },
+      "screenshots": [
+        "01_title.png",
+        "02_countdown.png",
+        "03_gameplay_start.png",
+        "04_after_input.png",
+        "05_drift_combo.png",
+        "06_nitro_boost.png",
+        "07_lap2_fog.png",
+        "08_lap3_rain.png",
+        "09_pause.png",
+        "10_victory.png",
+        "11_defeat.png",
+        "12_mountain_pass.png",
+        "13_tunnel.png"
+      ],
+      "required_files": {
+        "PRD.md": true,
+        "README.md": true,
+        "HANDOFF.md": true,
+        "package.json": true,
+        "dist/index.html": true,
+        "CLAUDE.md": true
+      },
+      "pass": true,
+      "skills_included": [
+        ".claude/skills/threejs-game-architect/SKILL.md",
+        ".claude/skills/threejs-playtest-qa/SKILL.md",
+        ".claude/skills/threejs-visual-audio-craft/SKILL.md"
+      ]
+    },
+    {
+      "game_id": "game_03_frost_relay",
+      "sessions": [
+        {
+          "order": 1,
+          "session_id": "session_01",
+          "role": "initial_brief",
+          "execution_tool": "Claude Code 2.1.201",
+          "upstream_model": "kimi-k3",
+          "started_at_utc": "2026-12-30T02:28:00Z",
+          "ended_at_utc": "2026-12-30T03:04:31Z",
+          "exit_code": 0,
+          "user_prompt": "做一个3D雪夜工业港口的潜行战术网页游戏，用Three.js，玩家利用集装箱掩体躲开巡逻无人机和探照灯，用电磁脉冲短时瘫痪设备，关闭3座信号中继塔后赶到码头乘船撤离。",
+          "http_calls": 70,
+          "models": [
+            "kimi-k3"
+          ],
+          "tool_counts": {
+            "Bash": 18,
+            "Read": 17,
+            "TaskCreate": 5,
+            "TaskUpdate": 9,
+            "Write": 27,
+            "Edit": 40
+          },
+          "input_tokens_total": 5226056,
+          "output_tokens_total": 77270,
+          "trace_file": "traces/session_01_traces.jsonl",
+          "manifest_file": "traces/session_01_manifest.json"
+        },
+        {
+          "order": 2,
+          "session_id": "session_02",
+          "role": "human_feedback_round_1",
+          "execution_tool": "Claude Code 2.1.201",
+          "upstream_model": "kimi-k3",
+          "started_at_utc": "2026-12-30T03:05:12Z",
+          "ended_at_utc": "2026-12-30T03:23:31Z",
+          "exit_code": 1,
+          "user_prompt": "看了截图，港口氛围和雷达很不错，按 HANDOFF.md 继续打磨一轮：把主角模型细化成带防寒服、兜帽、发光护目镜和战术背包的特工别像单色胶囊；加上相机防穿集装箱碰撞收缩、集装箱顶积雪与雪地脚印、以及登船撤离时的离港镜头演出，顺便把无人机和探照灯在画面里的存在感调明显些，跑完构建和试玩截图。",
+          "http_calls": 60,
+          "models": [
+            "kimi-k3"
+          ],
+          "tool_counts": {
+            "Bash": 3,
+            "Read": 15,
+            "TaskCreate": 6,
+            "TaskUpdate": 9,
+            "Edit": 47,
+            "Write": 1
+          },
+          "input_tokens_total": 4687184,
+          "output_tokens_total": 36253,
+          "trace_file": "traces/session_02_traces.jsonl",
+          "manifest_file": "traces/session_02_manifest.json"
+        },
+        {
+          "order": 3,
+          "session_id": "session_03",
+          "role": "human_feedback_round_2",
+          "execution_tool": "Claude Code 2.1.201",
+          "upstream_model": "kimi-k3",
+          "started_at_utc": "2026-12-30T03:26:06Z",
+          "ended_at_utc": "2026-12-30T03:30:25Z",
+          "exit_code": 0,
+          "user_prompt": "上一轮还没来得及完成收尾，`npx tsc --noEmit` 报了 src/entities/drone.ts 里 groundPool 私有属性访问错误。请修复编译错误，跑完 `npx tsc --noEmit && npm run build` 和 `node scripts/playtest.mjs` 刷新全部截图并复查，最后更新 HANDOFF.md。",
+          "http_calls": 21,
+          "models": [
+            "kimi-k3"
+          ],
+          "tool_counts": {
+            "Bash": 6,
+            "Read": 11,
+            "Edit": 6
+          },
+          "input_tokens_total": 594481,
+          "output_tokens_total": 4105,
+          "trace_file": "traces/session_03_traces.jsonl",
+          "manifest_file": "traces/session_03_manifest.json"
+        },
+        {
+          "order": 4,
+          "session_id": "session_04",
+          "role": "human_feedback_round_3",
+          "execution_tool": "Claude Code 2.1.201",
+          "upstream_model": "kimi-k3.2-flash",
+          "started_at_utc": "2026-12-30T06:44:12Z",
+          "ended_at_utc": "2026-12-30T07:26:53Z",
+          "exit_code": 1,
+          "user_prompt": "试玩后觉得角色、无人机、信号中继塔和港口集装箱/龙门吊的3D建模还偏简单，请把建模细节和材质光照再提一档，修好骇入中继塔时镜头贴进角色身体遮挡画面的问题，让开局画面里无人机和探照灯光锥更清晰，然后重新构建、跑完 playtest 刷新全部截图并更新 HANDOFF.md。",
+          "http_calls": 77,
+          "models": [
+            "kimi-k3.2-flash"
+          ],
+          "tool_counts": {
+            "Bash": 54,
+            "Read": 35,
+            "TaskCreate": 5,
+            "TaskUpdate": 9,
+            "Write": 7,
+            "Edit": 28
+          },
+          "input_tokens_total": 13921858,
+          "output_tokens_total": 175046,
+          "trace_file": "traces/session_04_traces.jsonl",
+          "manifest_file": "traces/session_04_manifest.json"
+        }
+      ],
+      "total_model_calls": 228,
+      "user_input_turns_after_initial": 3,
+      "models_used": [
+        "kimi-k3",
+        "kimi-k3.2-flash"
+      ],
+      "forbidden_models_found": [],
+      "written_files_in_traces": [
+        "<GAME_WORKSPACE>/.gitignore",
+        "<GAME_WORKSPACE>/HANDOFF.md",
+        "<GAME_WORKSPACE>/PRD.md",
+        "<GAME_WORKSPACE>/README.md",
+        "<GAME_WORKSPACE>/index.html",
+        "<GAME_WORKSPACE>/package.json",
+        "<GAME_WORKSPACE>/scripts/playtest.mjs",
+        "<GAME_WORKSPACE>/scripts/probe.mjs",
+        "<GAME_WORKSPACE>/src/audio/sound.ts",
+        "<GAME_WORKSPACE>/src/entities/drone.ts",
+        "<GAME_WORKSPACE>/src/entities/player.ts",
+        "<GAME_WORKSPACE>/src/entities/searchlight.ts",
+        "<GAME_WORKSPACE>/src/game.ts",
+        "<GAME_WORKSPACE>/src/main.ts",
+        "<GAME_WORKSPACE>/src/systems/camera.ts",
+        "<GAME_WORKSPACE>/src/systems/detection.ts",
+        "<GAME_WORKSPACE>/src/systems/footprints.ts",
+        "<GAME_WORKSPACE>/src/systems/input.ts",
+        "<GAME_WORKSPACE>/src/systems/particles.ts",
+        "<GAME_WORKSPACE>/src/types.ts",
+        "<GAME_WORKSPACE>/src/ui/hud.ts",
+        "<GAME_WORKSPACE>/src/ui/screens.ts",
+        "<GAME_WORKSPACE>/src/world/environment.ts",
+        "<GAME_WORKSPACE>/src/world/kit.ts",
+        "<GAME_WORKSPACE>/src/world/port.ts",
+        "<GAME_WORKSPACE>/src/world/textures.ts",
+        "<GAME_WORKSPACE>/src/world/towers.ts",
+        "<GAME_WORKSPACE>/tsconfig.json",
+        "<GAME_WORKSPACE>/vite.config.ts"
+      ],
+      "secret_leaks": [],
+      "build_ok": true,
+      "playtest_report": {
+        "startedAt": "2026-12-30T07:24:53.276Z",
+        "checks": {
+          "titleState": "pass",
+          "startState": "pass",
+          "playerMoved": "pass (11.8m)",
+          "pixelDiff": "pass (29.2%)",
+          "pauseState": "pass",
+          "empFired": "pass",
+          "fps": "WARN (10) — headless swiftshader",
+          "hackCameraClear": "pass (6.30m)",
+          "tower1": "pass",
+          "tower2": "pass",
+          "tower3": "pass",
+          "victory": "pass"
+        },
+        "screenshots": [
+          "qa_screenshots/01_title.png",
+          "qa_screenshots/02_gameplay_start.png",
+          "qa_screenshots/03_after_input.png",
+          "qa_screenshots/04_pause_overlay.png",
+          "qa_screenshots/05_emp_pulse.png",
+          "qa_screenshots/06_hacking.png",
+          "qa_screenshots/07_victory.png"
+        ],
+        "fps": 10,
+        "finalState": {
+          "state": "victory",
+          "phase": 3,
+          "playerPos": {
+            "x": 7.435990087631357,
+            "y": 1.711221281748739,
+            "z": -161.54330614000023
+          },
+          "towersRemaining": 0,
+          "detection": 0,
+          "alertLevel": "calm",
+          "empCharges": 4,
+          "cameraPos": {
+            "x": 19.51339612899703,
+            "y": 9.01277880798928,
+            "z": -133.23809088437497
+          },
+          "camToPlayerDist": 31.628494900394752,
+          "hackProgress": 0,
+          "hacking": false
+        },
+        "consoleErrors": [],
+        "consoleWarnings": [
+          "[.WebGL-0x11c00826600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "[.WebGL-0x11c00826600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+        ],
+        "errorCount": 0
+      },
+      "screenshots": [
+        "01_title.png",
+        "02_gameplay_start.png",
+        "03_after_input.png",
+        "04_pause_overlay.png",
+        "05_emp_pulse.png",
+        "06_hacking.png",
+        "07_victory.png"
+      ],
+      "required_files": {
+        "PRD.md": true,
+        "README.md": true,
+        "HANDOFF.md": true,
+        "package.json": true,
+        "dist/index.html": true,
+        "CLAUDE.md": true
+      },
+      "pass": true,
+      "skills_included": [
+        ".claude/skills/threejs-game-architect/SKILL.md",
+        ".claude/skills/threejs-playtest-qa/SKILL.md",
+        ".claude/skills/threejs-visual-audio-craft/SKILL.md"
+      ]
+    }
+  ]
+}

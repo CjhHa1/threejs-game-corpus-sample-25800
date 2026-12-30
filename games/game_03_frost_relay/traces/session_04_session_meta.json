@@ -1,0 +1,12 @@
+{
+  "game_id": "game_03_frost_relay",
+  "session_id": "session_04",
+  "execution_tool": "Claude Code 2.1.201",
+  "upstream_model": "kimi-k3.2-flash",
+  "fast_submodel": "kimi-k3.2-flash",
+  "capture_tool": "http_trace_proxy.py (transparent HTTP/SSE wire recorder)",
+  "started_at_utc": "2026-12-30T06:44:12Z",
+  "ended_at_utc": "2026-12-30T07:26:53Z",
+  "exit_code": 1,
+  "user_prompt": "试玩后觉得角色、无人机、信号中继塔和港口集装箱/龙门吊的3D建模还偏简单，请把建模细节和材质光照再提一档，修好骇入中继塔时镜头贴进角色身体遮挡画面的问题，让开局画面里无人机和探照灯光锥更清晰，然后重新构建、跑完 playtest 刷新全部截图并更新 HANDOFF.md。"
+}

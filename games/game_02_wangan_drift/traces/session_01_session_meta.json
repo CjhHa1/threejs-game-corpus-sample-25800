@@ -1,0 +1,12 @@
+{
+  "game_id": "game_02_wangan_drift",
+  "session_id": "session_01",
+  "execution_tool": "Claude Code 2.1.201",
+  "upstream_model": "kimi-k3.2-flash",
+  "fast_submodel": "kimi-k3.2-flash",
+  "capture_tool": "http_trace_proxy.py (transparent HTTP/SSE wire recorder)",
+  "started_at_utc": "2026-12-30T08:11:07Z",
+  "ended_at_utc": "2026-12-30T08:52:35Z",
+  "exit_code": 0,
+  "user_prompt": "做一个3D夜间高架公路与海岸山道的漂移赛车网页游戏，用Three.js，支持手刹漂移连击攒氮气加速，跟3辆AI对手跑3圈，后两圈陆续起雾、下斜雨且路面变湿滑增加挑战。"
+}

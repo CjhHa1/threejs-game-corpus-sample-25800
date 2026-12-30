@@ -1,0 +1,12 @@
+{
+  "game_id": "game_01_beacon_tide",
+  "session_id": "session_01",
+  "execution_tool": "Claude Code 2.1.201",
+  "upstream_model": "kimi-k3",
+  "fast_submodel": "kimi-k3.2-flash",
+  "capture_tool": "http_trace_proxy.py (transparent HTTP/SSE wire recorder)",
+  "started_at_utc": "2026-12-30T02:28:00Z",
+  "ended_at_utc": "2026-12-30T02:45:19Z",
+  "exit_code": 0,
+  "user_prompt": "做一个3D风暴海域帆船探索网页游戏，用Three.js，玩家根据风向调帆航行，在浓雾和雷暴中点亮4座离岛灯塔，要注意船体耐久和灯油，还能切海图看航线。"
+}
